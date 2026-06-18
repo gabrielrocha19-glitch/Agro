@@ -1,0 +1,200 @@
+/* ==========================================================================
+   Estilos Gerais e Reset
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ==========================================================================
+   Cabeçalho e Navegação (Header)
+   ========================================================================== */
+header {
+    background-color: #1b4d3e;
+    color: white;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 1.5rem;
+    cursor: default;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: 500;
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+    padding-bottom: 5px;
+}
+
+nav a:hover {
+    color: #a3e2a4;
+    border-bottom: 2px solid #a3e2a4;
+}
+
+/* ==========================================================================
+   Seção Hero (Banner Principal)
+   ========================================================================== */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), 
+                url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80') 
+                no-repeat center center/cover;
+    height: 60vh;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 1rem;
+}
+
+.hero h2 {
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+}
+
+.hero p {
+    font-size: 1.25rem;
+    max-width: 650px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+}
+
+/* ==========================================================================
+   Conteúdo Principal e Grid
+   ========================================================================== */
+.container {
+    max-width: 1100px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+}
+
+.section-title {
+    text-align: center;
+    color: #1b4d3e;
+    margin-bottom: 2.5rem;
+    font-size: 2.2rem;
+    position: relative;
+}
+
+/* Introdução (Sobre) */
+.about-text {
+    text-align: center; 
+    max-width: 800px; 
+    margin: 0 auto 4rem auto; 
+    font-size: 1.15rem;
+    color: #555;
+}
+
+/* Layout em Grid para os Cards */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2.5rem;
+    margin-bottom: 4rem;
+}
+
+/* Estilização dos Cards */
+.card {
+    background: white;
+    padding: 2.5rem 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border-top: 5px solid #2e7d32;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    color: #2e7d32;
+    margin-bottom: 1rem;
+    font-size: 1.4rem;
+}
+
+.card p {
+    color: #555;
+}
+
+/* Seção de Tecnologia (Agronomia 4.0) */
+.tech-section {
+    background: white; 
+    padding: 2.5rem; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.tech-section p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+.tech-list {
+    margin-left: 2rem;
+    list-style-type: square;
+}
+
+.tech-list li {
+    margin-bottom: 0.8rem;
+    color: #444;
+}
+
+.tech-list strong {
+    color: #1b4d3e;
+}
+
+/* ==========================================================================
+   Rodapé (Footer)
+   ========================================================================== */
+footer {
+    background-color: #1b4d3e;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 4rem;
+    font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   Responsividade (Ajustes para ecrãs pequenos / telemóveis)
+   ========================================================================== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+    
+    nav a {
+        margin: 0 0.75rem;
+    }
+
+    .hero h2 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+}
