@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroFuturo | O Canal da Agronomia</title>
+    <style>
+        /* Estilos Gerais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho e Navegação */
+        header {
+            background-color: #1b4d3e;
+            color: white;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 1.5rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #a3e2a4;
+        }
+
+        /* Seção Hero (Banner) */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover;
+            height: 60vh;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 1rem;
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+        }
+
+        /* Conteúdo Principal */
+        .container {
+            max-width: 1100px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .section-title {
+            text-align: center;
+            color: #1b4d3e;
+            margin-bottom: 2rem;
+            font-size: 2rem;
+        }
+
+        /* Cards de Pilares */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 5px solid #2e7d32;
+        }
+
+        .card h3 {
+            color: #2e7d32;
+            margin-bottom: 1rem;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #1b4d3e;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌱 AgroFuturo</h1>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#pilares">Pilares</a>
+            <a href="#tecnologia">Tecnologia</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>O Futuro da Agricultura Sustentável</h2>
+        <p>Conectando ciência, tecnologia e a terra para alimentar o mundo de forma inteligente.</p>
+    </section>
+
+    <main class="container" id="sobre">
+        <h2 class="section-title">O que é Agronomia?</h2>
+        <p style="text-align: center; max-width: 800px; margin: 0 auto 3rem auto; font-size: 1.1rem;">
+            A Agronomia é a ciência que estuda e desenvolve técnicas para melhorar a produção agrícola e pecuária. Ela une conhecimentos de biologia, química, física e economia para otimizar o uso do solo, combater pragas e garantir a segurança alimentar global de forma sustentável.
+        </p>
+
+        <h2 class="section-title" id="pilares">Grandes Áreas de Atuação</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Fitotecnia</h3>
+                <p>Estudo das técnicas de cultivo de plantas, desde o plantio até a colheita, focando em máxima produtividade e qualidade do alimento.</p>
+            </div>
+            <div class="card">
+                <h3>Ciência do Solo</h3>
+                <p>Compreensão da nutrição da terra, manejo de fertilizantes, irrigação e conservação do solo para evitar a erosão.</p>
+            </div>
+            <div class="card">
+                <h3>Defesa Fitossanitária</h3>
+                <p>Monitoramento e controle de pragas, doenças e plantas daninhas que afetam as lavouras, usando manejo integrado.</p>
+            </div>
+        </div>
+
+        <h2 class="section-title" id="tecnologia">Agronomia 4.0</h2>
+        <div style="background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
+            <p>A tecnologia transformou o campo. Hoje, a agronomia conta com ferramentas de ponta para otimizar os recursos:</p>
+            <ul style="margin: 1rem 0 0 2rem;">
+                <li><strong>Drones:</strong> Para mapeamento de falhas e aplicação precisa de insumos.</li>
+                <li><strong>Sensores IoT:</strong> Medem a umidade do solo em tempo real.</li>
+                <li><strong>Satélites:</strong> Monitoramento de grandes extensões de terra e previsão do clima.</li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AgroFuturo - Criado para entusiastas do campo.</p>
+    </footer>
+
+</body>
+</html>
